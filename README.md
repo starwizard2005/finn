@@ -1,6 +1,6 @@
 # FINN: what changed, why it matters, who to call
 
-A mobile-first investment agent for an Indian-equities investor, built for the ENAM Founding AI Engineer build challenge.
+A mobile-first investment agent for an Indian-equities investor.
 
 - **Brief (Push).** Every NSE filing across an 18-stock portfolio, scored for materiality with visible reasons. Each event's filings are folded into one card, and routine paperwork is collapsed into a single line. End-of-day price and volume alerts use thresholds you set, and each move is matched to the filing that best explains it. When no filing explains a move, FINN says so.
 - **Ask (Pull).** Research on any NSE ticker, grounded only in primary sources: snapshot, trajectory, balance sheet, cash quality, **promised vs delivered** from earnings-call transcripts, and bull vs bear.
